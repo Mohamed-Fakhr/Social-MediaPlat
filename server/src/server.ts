@@ -6,7 +6,6 @@ import connectToDatabase from "./servics/mongo.js";
 dotenv.config();
 const PORT = process.env.PORT;
 
-// Create and start server
 const server = http.createServer(app);
 async function startServer() {
   try {
